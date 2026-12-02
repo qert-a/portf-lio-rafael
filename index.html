@@ -1,10 +1,6 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Rafael Sousa Leal, Design Educacional">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Rafael Sousa Leal</title>
+<meta name="claude:viewport-fit-sides" content="cover">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Dots&family=Titillium+Web:wght@400;600;700;900&family=Courier+Prime:wght@700&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a loud personal portfolio
@@ -103,15 +99,19 @@ h1{font-size:clamp(34px,4.8vw,64px);margin-bottom:14px;line-height:1.05}
 .facts li{border-bottom:2px solid var(--k);padding:9px 0}
 .facts li:last-child{border:0;padding-bottom:0}
 /* experiência */
-.fx{background:#071a26;color:var(--w);margin-bottom:44px!important;box-shadow:9px 9px 0 var(--k),0 0 46px 8px #56c0f0b0}
-.fx .bar{color:var(--k);min-height:46px;font-size:17px}
+#experiencia .win{border-color:#2b6f8f;box-shadow:0 10px 30px #1b6a8a38}
+#experiencia .win:hover{transform:translateY(-2px);box-shadow:0 14px 38px #1b6a8a4d}
+#experiencia .bar{border-color:#2b6f8f55;background:linear-gradient(#fffc,#fff6 48%,#fff3 50%,#fff8),linear-gradient(90deg,var(--sky),var(--lime))}
+#experiencia .bar::after{opacity:.6}
+#experiencia .fx{background:linear-gradient(160deg,#ffffffd9,#d9f3fdd9 55%,#e6f8cfd9);margin-bottom:44px;box-shadow:0 18px 60px #2f9fd047,0 0 0 7px #ffffff80}
+.fx .bar{min-height:44px;font-size:16px}
 .fxh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px 30px;padding:clamp(20px,3vw,34px) clamp(16px,3vw,34px) 0}
-.fxh h3{font:400 clamp(25px,3.6vw,42px)/1.15 var(--d)}
-.read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:clamp(16px,3vw,34px)}
-.read li{position:relative;display:flex;flex-direction:column;border:2px solid #8fdcff66;border-radius:14px;background:linear-gradient(#ffffff38,#ffffff14 47%,#fff0 50%,#56c0f02b),#0d3146;padding:clamp(14px,2vw,26px);font-size:clamp(15px,1.5vw,19px);line-height:1.3;font-weight:600;transition:transform .2s,box-shadow .2s,border-color .2s}
-.read b{font:400 clamp(30px,5vw,66px)/1.1 var(--d);letter-spacing:-.04em;white-space:nowrap;margin-bottom:10px;background:linear-gradient(#f4fff0,#d0efa9 35%,#7ed957 60%,#56c0f0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px #56c0f088)}
-.read small{margin-top:auto;padding-top:12px;font:700 14px/1.2 var(--m);color:var(--sky)}
-.read li:hover{transform:translateY(-5px);border-color:var(--green);box-shadow:0 0 26px 3px #7ed95799}
+.fxh h3{font:400 clamp(25px,3.6vw,42px)/1.15 var(--d);color:#0a4a66}
+.read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:clamp(16px,3vw,34px)}
+.read li{display:flex;flex-direction:column;border:1px solid #fff;border-radius:20px;background:linear-gradient(#fff,#ffffffb0 47%,#ffffff70 50%,#ffffffa8);box-shadow:0 6px 18px #2f9fd02e;padding:clamp(14px,2vw,26px);font-size:clamp(15px,1.5vw,19px);line-height:1.3;font-weight:600;transition:transform .35s,box-shadow .35s}
+.read b{font:400 clamp(30px,5vw,62px)/1.1 var(--d);letter-spacing:-.04em;white-space:nowrap;margin-bottom:10px;background:linear-gradient(100deg,#0f78ad,#23894f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.read small{margin-top:auto;padding-top:12px;font:700 14px/1.2 var(--m);color:#0a5d85}
+.read li:hover{transform:translateY(-3px);box-shadow:0 12px 28px #2f9fd052}
 .jobs{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:34px;align-items:start}
 .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;margin:4px 0 14px;font-weight:600}
 .dot li{padding:7px 0 7px 26px;position:relative;transition:padding .18s}
@@ -208,6 +208,69 @@ figcaption{border-top:2px solid var(--k);padding:8px 12px;font-size:15px;font-we
 .ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
 .ct .big{font-size:clamp(18px,2.1vw,25px);font-weight:700;overflow-wrap:anywhere;margin-bottom:18px;display:block}
 .say .win,.ct .win{height:100%}
+.feed{background:linear-gradient(#e9f8ff,#f4fbea);border-bottom:2px solid var(--k)}
+.ptabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid var(--k);background:var(--k);gap:2px}
+.ptabs button{border:0;min-height:48px;padding:6px 8px;font:700 15px/1.2 var(--t);background:linear-gradient(#fff,#e3f4fb)}
+.ptabs button:hover{background:linear-gradient(#fff,#bfe8fb)}
+.ptabs [aria-selected=true]{background:linear-gradient(#fffa,#fff3 48%,#fff0 50%,#fff5) var(--green)}
+.ptabs button:focus-visible,.post:focus-visible{outline-offset:-3px}
+.post{height:400px;overflow:auto;overscroll-behavior:auto;background:#fff;padding:20px clamp(16px,2vw,24px)}
+.by{display:flex;gap:12px;align-items:center;margin-bottom:14px;line-height:1.3}
+.by span{display:block;font-size:15px}.by span span{display:inline}
+html[data-lang=en] .by [lang="pt-BR"],html:not([data-lang=en]) .by [lang=en]{display:none}
+.ava{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--k);background:linear-gradient(#fffc,#fff4 47%,#fff0 50%,#fff7),var(--sky)}
+.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.gal button{grid-column:span 2;padding:0;border:2px solid #2b6f8f;border-radius:12px;overflow:hidden;background:#d7f1fc;aspect-ratio:1;transition:transform .25s,box-shadow .25s}
+.gal button:nth-child(-n+2){grid-column:span 3;aspect-ratio:4/3}
+.gal img{display:block;width:100%;height:100%;object-fit:cover}
+.gal button:hover{transform:translateY(-3px);box-shadow:0 8px 20px #2f9fd066}
+.gal button:nth-child(3):nth-last-child(2),.gal button:nth-child(4):last-child{grid-column:span 3;aspect-ratio:4/3}
+#lb{padding:0;border:2px solid var(--k);border-radius:14px;overflow:hidden;max-width:min(94vw,1000px);background:#0d1d26;box-shadow:0 20px 60px #000a}
+#lb::backdrop{background:#06202ecc}
+#lb>img{display:block;max-width:100%;max-height:calc(94dvh - 150px);margin:auto}
+#lb .bar{background:linear-gradient(#fff9,#fff3 48%,#fff0 50%,#fff5),linear-gradient(90deg,var(--sky),var(--green))}
+#lb .bar::after{display:none}
+#lb .fnav{border-top:2px solid var(--k);min-width:min(88vw,320px)}
+.ptx{font-size:17px;overflow-wrap:anywhere}
+.orig{font-size:15px;font-style:italic}
+.tag{color:#0a5d85;font-weight:600}
+.fnav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-top:2px solid var(--k);background:linear-gradient(#fff,#d7f1fc);font-weight:700}
+.fnav .btn{min-height:44px;min-width:48px;justify-content:center;padding:4px 14px;box-shadow:2px 2px 0 var(--k)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ct .win{height:auto}
+.lcol{display:grid;gap:26px;align-content:start}
+.ct .lk{display:flex;flex-direction:column}
+.lk .feed{flex:1;display:flex;flex-direction:column}
+.lk .post{flex:1 0 400px;height:0}
+.msg{display:grid;gap:14px}
+.topics{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.topics legend,.fld{font-weight:700}
+.topics legend{margin-bottom:6px}
+.topics label{position:relative}
+.topics input{position:absolute;inset:0;opacity:0;margin:0;cursor:inherit}
+.topics label>span{display:block;border:2px solid var(--k);border-radius:999px;padding:7px 15px;font-weight:600;background:linear-gradient(#fff,#fff 48%,#e6f2f7 52%,#fff);transition:box-shadow .2s}
+.topics label:hover>span{box-shadow:0 0 14px 2px var(--sky)}
+.topics input:checked+span{background:linear-gradient(#fffa,#fff3 48%,#fff0 50%,#fff5) var(--green)}
+.topics input:focus-visible+span{outline:3px solid var(--or);outline-offset:2px}
+.fld input,.fld textarea{display:block;width:100%;margin-top:4px;border:2px solid var(--k);border-radius:12px;background:linear-gradient(#e6f5fc,#fff 30%);color:var(--k);font:400 17px/1.4 var(--t);padding:9px 12px;min-height:46px;resize:vertical}
+.hud{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;font-weight:600}
+.gtime{height:12px;border-block:2px solid var(--k);background:#dfeef4}
+.gtime i{display:block;height:100%;transform-origin:0 0;background:linear-gradient(#e2ffd0,#8fe36a 48%,#4fc02c 52%,#9bf07a)}
+.arena{position:relative;height:250px;overflow:hidden;background:radial-gradient(60% 60% at 80% 0,#fff,#fff0),linear-gradient(#56c0f0,#a9e2fb 60%,#d0efa9);touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.arena:focus-visible{outline-offset:-4px}
+.gmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;font-weight:600}
+.gmsg p{margin:0;max-width:34ch}
+#gend{font:400 22px/1.2 var(--d)}#gend:empty{display:none}
+.gb{position:absolute;border:0;padding:0;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fff 0 9%,#fff8 12%,#fff0 32%),radial-gradient(circle,#fff3 50%,#d8f6ffcc 66%,#fff 70%);box-shadow:0 4px 12px #0a4a6a44;animation:gb 2.6s linear both}
+.gb.g{background:radial-gradient(circle at 32% 26%,#fff 0 9%,#fff8 12%,#fff0 32%),radial-gradient(circle,#ffb39c 40%,#fa643f 70%)}
+@keyframes gb{from{transform:translateY(0)}to{transform:translateY(-230px)}}
+.plus{position:absolute;font:400 20px var(--d);pointer-events:none;animation:plus .6s ease-out both}
+@keyframes plus{to{transform:translateY(-26px);opacity:0}}
+.ct .acts{margin-top:0;align-items:center}
+.ico{display:grid;place-items:center;width:60px;height:60px;border-radius:16px;border:2px solid #f2f2f2;background:linear-gradient(#fff9,#fff3 47%,#fff0 50%,#fff3) var(--c);transition:transform .25s,box-shadow .25s}
+.ico svg{width:36px}
+.ico:hover,.ico:focus-visible{transform:translateY(-4px);box-shadow:0 0 20px 3px var(--sky)}
+footer address{font-style:normal;display:flex;flex-wrap:wrap;gap:14px}
 footer{background:var(--k);color:var(--w);font-size:15px}
 footer .band{padding-block:30px;display:flex;flex-wrap:wrap;gap:16px 34px;justify-content:space-between;align-items:center}
 footer .band>*{margin:0}
@@ -267,8 +330,6 @@ section{position:relative;overflow:clip}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 
-</head>
-<body>
 <header class="nav">
   <a class="mark" href="#inicio" aria-label="Rafael Sousa Leal"><svg viewBox="-50 -50 100 100" fill="none" stroke="currentColor" stroke-width="7"><circle r="30"/><ellipse rx="13" ry="30"/><path d="M-30 0h60M0-30v-8M26 15l8 5M-26 15l-8 5"/><g fill="currentColor" stroke="none"><circle cy="-40" r="10"/><circle cx="35" cy="20" r="10"/><circle cx="-35" cy="20" r="10"/></g></svg></a>
   <nav class="rail" id="rail"><i></i></nav>
@@ -280,7 +341,7 @@ section{position:relative;overflow:clip}
     <div class="win plate">
       <div class="warn"><svg viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="#0c0e0b" stroke-width="3"><path d="M11 10 24 22 39 8M24 22l14 14M24 22 8 34"/><circle cx="24" cy="22" r="8" fill="#f2f2f2"/><g fill="#7ed957"><circle cx="10" cy="9" r="5"/><circle cx="39" cy="8" r="5"/><circle cx="39" cy="36" r="5"/><circle cx="8" cy="35" r="5"/></g></svg><div><span lang="pt-BR">Ideias que se conectam</span><span lang="en">Ideas that connect</span></div></div>
       <div class="in"><h1 class="gl">Rafael Sousa Leal</h1>
-        <p class="role"><span lang="pt-BR">Design Educacional em São Paulo</span><span lang="en">Educational design in São Paulo</span></p>
+        <p class="role"><span lang="pt-BR">Designer Educacional em São Paulo</span><span lang="en">Educational designer in São Paulo</span></p>
         <p><span lang="pt-BR">Meu objetivo é contribuir para projetos que unam inovação e educação, promovendo aprendizagens relevantes em diferentes contextos com o uso de ferramentas tecnológicas.</span><span lang="en">My goal is to contribute to projects that bring innovation and education together, using technology to foster meaningful learning in different contexts.</span></p>
         <div class="acts"><a class="btn" href="#sobre"><span lang="pt-BR">Iniciar exposição</span><span lang="en">Begin exposure</span></a><a class="btn b" href="#contato"><span lang="pt-BR">Fale comigo</span><span lang="en">Get in touch</span></a></div></div>
     </div>
@@ -346,12 +407,23 @@ section{position:relative;overflow:clip}
 <section id="contato"><div class="band">
   <div class="head"><h2 class="gl"><span lang="pt-BR">Entre em contato.</span><span lang="en">Get in touch.</span></h2><p><span lang="pt-BR">Tarde demais para esquecer. Vamos criar algo juntos?</span><span lang="en">Too late to forget now. Shall we make something together?</span></p></div>
   <div class="ct">
-    <div class="win"><div class="bar">e-mail</div><div class="in"><a class="big" href="mailto:rafaleal14@outlook.com">rafaleal14@outlook.com</a><button class="btn" id="copy"><span lang="pt-BR">Copiar e-mail</span><span lang="en">Copy email</span></button> <span id="ok" role="status"></span></div></div>
-    <div class="win"><div class="bar o">LinkedIn</div><div class="in"><a class="big" href="https://www.linkedin.com/in/itsmerafaelsousa" target="_blank" rel="noopener">linkedin.com/in/itsmerafaelsousa</a><a class="btn" href="https://www.linkedin.com/in/itsmerafaelsousa" target="_blank" rel="noopener"><span lang="pt-BR">Abrir perfil</span><span lang="en">Open profile</span></a></div></div>
+    <div class="lcol"><div class="win"><div class="bar">e-mail</div><div class="in"><a class="big" href="mailto:rafaleal14@outlook.com">rafaleal14@outlook.com</a><div class="acts"><a class="btn b" href="mailto:rafaleal14@outlook.com"><span lang="pt-BR">Enviar e-mail</span><span lang="en">Send email</span></a><button class="btn" id="copy"><span lang="pt-BR">Copiar e-mail</span><span lang="en">Copy email</span></button> <span id="ok" role="status"></span></div></div></div>
+    <div class="win"><div class="bar o"><span lang="pt-BR">bolhas.exe</span><span lang="en">bubbles.exe</span></div>
+      <div class="hud"><span><span lang="pt-BR">Pontos</span><span lang="en">Score</span>: <b id="gs">0</b></span><span><span lang="pt-BR">Recorde</span><span lang="en">Best</span>: <b id="gr">0</b></span><span><b id="gt">20</b> s</span></div>
+      <div class="gtime"><i id="gbar"></i></div>
+      <div class="arena" id="arena" tabindex="0" role="group" aria-labelledby="ghelp"><div class="gmsg" id="gmsg"><p id="ghelp"><span lang="pt-BR">Estoure o máximo de bolhas em 20 segundos. As laranjas valem 3. No teclado, use espaço.</span><span lang="en">Pop as many bubbles as you can in 20 seconds. Orange ones are worth 3. On a keyboard, use space.</span></p><p id="gend" role="status"></p><button class="btn b" id="gplay"><span lang="pt-BR">Jogar</span><span lang="en">Play</span></button></div></div>
+    </div>
+    <div class="win"><div class="bar"><span lang="pt-BR">nova_mensagem.txt</span><span lang="en">new_message.txt</span></div><form class="in msg" id="msg" novalidate>
+      <fieldset class="topics"><legend><span lang="pt-BR">Assunto</span><span lang="en">Subject</span></legend><label><input type="radio" name="topic" value="0" checked><span><span lang="pt-BR">Projeto</span><span lang="en">Project</span></span></label><label><input type="radio" name="topic" value="1"><span><span lang="pt-BR">Colaboração</span><span lang="en">Collaboration</span></span></label><label><input type="radio" name="topic" value="2"><span><span lang="pt-BR">Vaga</span><span lang="en">Job</span></span></label><label><input type="radio" name="topic" value="3"><span><span lang="pt-BR">Só um oi</span><span lang="en">Just saying hi</span></span></label></fieldset>
+      <label class="fld"><span lang="pt-BR">Seu nome</span><span lang="en">Your name</span><input id="mname" autocomplete="name" maxlength="80"></label>
+      <label class="fld"><span lang="pt-BR">Recado</span><span lang="en">Message</span><textarea id="mtext" rows="3" maxlength="1000" aria-describedby="merr"></textarea></label>
+      <div class="acts"><a class="btn" id="msend" href="mailto:rafaleal14@outlook.com"><span lang="pt-BR">Abrir no e-mail</span><span lang="en">Open in email</span></a><span id="merr" role="status"></span></div>
+    </form></div></div>
+    <div class="win lk"><div class="bar o">LinkedIn</div><div class="feed" id="feed"></div><div class="in"><a class="big" href="https://www.linkedin.com/in/itsmerafaelsousa" target="_blank" rel="noopener">linkedin.com/in/itsmerafaelsousa</a><a class="btn" href="https://www.linkedin.com/in/itsmerafaelsousa" target="_blank" rel="noopener"><span lang="pt-BR">Abrir perfil</span><span lang="en">Open profile</span></a></div></div>
   </div>
 </div></section>
 </main>
-<footer><div class="band"><div>Rafael Sousa Leal, São Paulo, <span lang="pt-BR">Brasil</span><span lang="en">Brazil</span></div><ul class="sw"><li style="background:#56c0f0">#56c0f0</li><li style="background:#d0efa9">#d0efa9</li><li style="background:#7ed957">#7ed957</li><li style="background:#fa643f">#fa643f</li><li style="background:#f2f2f2">Titillium Web</li></ul></div></footer>
+<footer><div class="band"><div>Rafael Sousa Leal, São Paulo, <span lang="pt-BR">Brasil</span><span lang="en">Brazil</span></div><address><a class="ico" style="--c:#7ed957" href="mailto:rafaleal14@outlook.com" title="rafaleal14@outlook.com" aria-label="E-mail: rafaleal14@outlook.com"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12h36v25H6z" fill="#fff" stroke="#0c0e0b" stroke-width="3" stroke-linejoin="round"/><path d="m6 12 18 15 18-15" fill="#d0efa9" stroke="#0c0e0b" stroke-width="3" stroke-linejoin="round"/></svg></a><a class="ico" style="--c:#0a66c2" href="https://www.linkedin.com/in/itsmerafaelsousa" target="_blank" rel="noopener" title="linkedin.com/in/itsmerafaelsousa" aria-label="LinkedIn: itsmerafaelsousa"><svg viewBox="0 0 48 48" aria-hidden="true" fill="#fff"><circle cx="12.500" cy="11.500" r="4.500"/><path d="M8.500 19h8v21h-8zM21 19h7.600v2.900c1.300-2 3.700-3.500 6.900-3.500 6 0 8.500 3.900 8.500 10.200V40h-8V29.700c0-2.900-1-4.500-3.300-4.500-2.500 0-3.700 1.800-3.700 4.600V40h-8z"/></svg></a></address><ul class="sw"><li style="background:#56c0f0">#56c0f0</li><li style="background:#d0efa9">#d0efa9</li><li style="background:#7ed957">#7ed957</li><li style="background:#fa643f">#fa643f</li><li style="background:#f2f2f2">Titillium Web</li></ul></div></footer>
 
 <script>
 {
@@ -362,7 +434,7 @@ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const S=[['inicio','Início','Home','Ponto de contato.','Point of contact.'],['sobre','Sobre','About','Quem é o agente.','Who the agent is.'],['experiencia','Experiência','Experience','Efeitos registrados.','Effects on record.'],['projetos','Projetos','Projects','Amostras coletadas.','Collected samples.'],['habilidades','Habilidades','Skills','Competências.','Abilities.'],['ferramentas','Ferramentas','Tools','Programas que uso.','Software I use.'],['formacao','Formação','Education','Por onde aprendi.','Where I learned.'],['depoimentos','Depoimentos','Testimonials','Feedbacks recebidos.','Feedback received.'],['contato','Contato','Contact','Abrir a contenção.','Break containment.']];
 $('#rail').insertAdjacentHTML('beforeend',S.map(s=>`<a href="#${s[0]}"><b></b><span class="l">${L(s[1],s[2])}</span><span class="tip"><u data-s>${L(s[1],s[2])}</u><em>${L(s[3],s[4])}</em></span></a>`).join(''));
 S.forEach((s,i)=>{const n=S[i+1];$('#'+s[0]).insertAdjacentHTML('beforeend',n?`<a class="next" href="#${n[0]}"><span>${L('Próximo: '+n[1],'Next: '+n[2])}</span><span aria-hidden="true">&gt;&gt;&gt;</span></a>`:`<a class="next" href="#inicio"><span>${L('Voltar para o início','Back to the start')}</span><span aria-hidden="true">&lt;&lt;&lt;</span></a>`)});
-const T=[['Design Educacional','Educational Design'],['Contém aprendizagem','Contains learning'],['Não é possível desaprender','Cannot be unlearned'],['Gamificação','Gamification'],['Exposição voluntária','Voluntary exposure'],['Interfaces educacionais','Educational interfaces']];
+const T=[['Designer Educacional','Educational Designer'],['Contém aprendizagem','Contains learning'],['Não é possível desaprender','Cannot be unlearned'],['Gamificação','Gamification'],['Exposição voluntária','Voluntary exposure'],['Interfaces educacionais','Educational interfaces']];
 const run=T.concat(T).map(t=>`<span>${L(...t)}</span>`).join('');
 $('#tape').innerHTML=`<span>${run}</span><span>${run}</span>`;
 $('#read').innerHTML=[['+40%','de alcance digital','digital reach'],['-60%','de tempo de atendimento (10 para 4 min)','service time (10 to 4 min)'],['+30%','de satisfação do público','customer satisfaction'],['500+','cadastros duplicados limpos','duplicate records cleaned up'],['-90%','de erros na base','database errors'],['+25%','de retenção de clientes','customer retention']].map((r,i)=>`<li><b>${r[0]}</b><span>${L(r[1],r[2])}</span><small>${i?'Óticas Belém':'INSA'}</small></li>`).join('');
@@ -447,6 +519,25 @@ $('#edu').innerHTML=job('','unifesp.edu',L('Universidade Federal de São Paulo',
 $('#langs').innerHTML=[['Português','Portuguese','Nativo','Native'],['Inglês','English','C2, fluente','C2, fluent'],['Alemão','German','Iniciante','Beginner'],['Mandarim','Mandarin','Iniciante','Beginner']].map(x=>`<li><b>${L(x[0],x[1])}</b>${L(x[2],x[3])}</li>`).join('');
 $('#say').innerHTML=[['','TextEdit','Muito competente e flexível','Very competent and flexible','É muito bom trabalhar com o Rafa. Ele sempre tem ótimas ideias e esbanja competência mesmo quando a demanda é urgente!','It\'s great working with Rafa. He always has great ideas and is full of competence even when the request is urgent!','Rafael Belotti'],['o','preview.jpg','Designer inspirador de verdade','A truly inspiring designer','Rafael cria designs incríveis. Ele consegue destacar a beleza nas coisas simples, é um designer que inspira tanto nas propostas quanto nas artes.','Rafael creates incredible designs. He brings out the beauty in simple things, and is a designer who inspires in both his proposals and his artwork.','Irmã Maria','Sister Maria']].map(x=>`<div class="win"><div class="bar ${x[0]}">${x[1]}</div><div class="in"><div class="stars" role="img" aria-label="4/5"><span>★</span><span>★</span><span>★</span><span>★</span><i>★</i></div><h3>“${L(x[2],x[3])}”</h3><p>${L(x[4],x[5])}</p><strong>${L(x[6],x[7])}</strong></div></div>`).join('');
 
+/* LinkedIn posts, shown in full on this page: id, title PT, title EN, date PT, date EN, text */
+const POSTS=[["7525476212622696449","Até mais, INSA","See you, INSA","9 nov 2026","Nov 9, 2026","No dia de hoje encerro o ciclo de colaborador em minha segunda casa. 🏠\n\nEstive e servi com toda a força, disposição e carinho para com a função que me foi aplicada, espero ter ajudado, auxiliado, alegrado cada um que aqui pisou durante a minha estadia.\n\nNunca, nunca deixarei de estar em contato com o Pátio, as Paredes e o Ambiente que me formaram como pessoa, que me ensinaram tanto, me aprimoraram como SER e me ensinaram o que é SER SALESIANO.\n\nAgradeço imensamente a todos que me acompanharam nesse ciclo, em especial, a Irmã Maria, Jacqueline (minha diretora em outro ciclo), Daniel (meu coordenador em outro ciclo), Bruno Farias, Everton, Suzana, Ryan, Michele, Catarina, Fábio, Bianca, Maria, Amanda e tantos outros nomes. Agradeço a cada aluno e aluna que aceitou e enfrentou desafios comigo, caminharam junto em projetos, eventos, momentos e no dia a dia. Vocês foram luz para o meu caminho. 💡\n\nEsse 1 ano e 10 meses passaram como um trem, desta viagem levarei comigo infinitas memórias, experiências, aprendizados, ensinamentos, afetos e o sorriso de cada um em meu coração.\n\nNunca é um Adeus quando saio do INSA, mas sim um até mais. Fui aluno em um ciclo, colaborador neste ciclo e agora enfrento um novo ciclo apenas como ex-aluno.\n\nAinda sim para sempre serei fruto da casa salesiana mais especial que já pisei em toda a minha vida. 💗"],
+["7524923473807433728","E Depois?","What Comes Next?","7 nov 2026","Nov 7, 2026","E se a melhor forma de encerrar um ciclo fosse compartilhar tudo aquilo que aprendemos ao longo dele? 💡\n\nA ideia começou a partir de uma conversa e de uma provocação do meu grande amigo e professor Bruno Farias, durante meu período como Aprendiz, gostaria de realizar um projeto que deixasse explicito que nos somos os protagonistas da nossa vida, do nosso sucesso profissional, da nossa caminhada corporativa. A reflexão despertou o desejo de retribuir um pouco do conhecimento adquirido ao longo da trajetória.\n\nA partir dessa inspiração inicial, pude amadurecer a proposta, explorar possibilidades, estruturar os conteúdos e desenvolver uma experiência própria, até que ela se transformasse no E Depois.\n\nPróximo ao encerramento do meu contrato como Jovem Aprendiz no CIEE - Centro de Integração Empresa-Escola, assumi a idealização e o desenvolvimento da iniciativa devido a uma provocação do meu instrutor Anderson Aires Freitas durante a capacitação: \"a formação pertencia a cada um de nós aprendizes\". Segui e trabalhei desde a concepção da identidade visual e do planejamento até a elaboração do roteiro, dos materiais de apoio e da apresentação. A proposta foi organizada para apresentar diferentes caminhos que poderiam aproximar os participantes de seus objetivos pessoais, acadêmicos e profissionais. 💜\n\nIdealizei e desenvolvi individualmente a proposta, desde a identidade visual, o planejamento e o roteiro até a construção dos materiais e da apresentação. O encontro abordou diferentes possibilidades de desenvolvimento:\n• Educação: caminhos para ingressar na faculdade, plataformas de aprendizagem e obtenção de certificados.\n• Carreira: plataformas de oportunidades profissionais, construção de currículo e a importância de conhecer o modelo ATS.\n• Desenvolvimento pessoal: a importância do inglês e a construção de uma apresentação profissional por meio de uma dinâmica de Elevator Pitch.\n• Conexões: criação de um espaço para compartilharmos nossos perfis no LinkedIn e ampliarmos nossa rede de contatos.\n\nTambém organizei um mapa do projeto, reuni links de acesso, desenvolvi QR Codes para facilitar a navegação e encerrei o encontro com um Kahoot, acompanhado de uma premiação simbólica (de chocolates 🍫) para tornar o momento ainda mais descontraído.\n\nMais do que apresentar conteúdos, meu objetivo era oferecer possibilidades e mostrar que existem diferentes rotas para chegar aos nossos objetivos, sejam eles acadêmicos ou profissionais. 😃\n\nSaio dessa experiência com uma percepção ainda mais forte: \"compartilhar conhecimento também é uma forma de aprender, construir pontes e contribuir para o desenvolvimento de outras pessoas.\"\n\nAgradeço ao instrutor Anderson Aires Freitas pela provocação que deu origem à iniciativa e a todos os colegas que participaram, contribuíram e fizeram desse momento uma experiência tão especial! 😁\n\n#DesignEducacional #TecnologiaEducacional #Aprendizagem #DesenvolvimentoProfissional #ProtagonismoJuvenil"],
+["7512713263139295232","VELOX","VELOX","5 out 2026","Oct 5, 2026","VELOX 🏍️\nDurante o período de capacitação final como Jovem Aprendiz no CIEE, tive a oportunidade de participar de uma atividade que uniu criatividade, tecnologia, planejamento e trabalho em equipe.\n\nFoi uma experiência que me permitiu sair um pouco da teoria e experimentar, na prática, como ideias podem se transformar em projetos concretos.\n\nO desafio foi desenvolver um projeto conceitual de um produto inovador. Eu e minha equipe decidimos criar o VELOX, explorando desde a construção do produto que seria vendido, suas funcionalidades e estrutura, sua identidade visual e público-alvo até a análise SWOT, oportunidades de mercado e proposta de valor.\n\nUma das partes mais interessantes foi trabalhar na concepção de mini projetos-piloto e protótipos, incluindo um capacete desenvolvido conceitualmente com o apoio da impressão 3D. (obrigado Rafael Belotti!)\n\nFoi muito legal pensar em como um produto poderia ser idealizado, representado visualmente e ganhar forma por meio da tecnologia. Ao longo da atividade, pude exercitar criatividade, pensamento crítico, organização e resolução de problemas, além de compreender melhor a importância de pesquisar, planejar e avaliar diferentes possibilidades antes de chegar a uma solução.\n\nAo final da atividade, apresentamos o projeto a outros colegas de capacitação e a outros instrutores! Nossos \"visitantes\" nos avaliaram seguindo categorias escolhidas pelo nosso instrutor Anderson Aires Freitas e o VELOX foi escolhido como melhor projeto!! 🏆\n\nSou grato ao CIEE pela oportunidade e por proporcionar momentos de aprendizado que contribuem para minha formação pessoal e profissional. Mais do que o resultado final, levo comigo a experiência de experimentar, construir e aprender durante todo o processo!\n\nAgradeço também a meus colegas de capacitação: Alisson, Ana Carolina Beatriz e Eduarda! 🥰\n\nCIEE - Centro de Integração Empresa-Escola\n#CIEE #JovemAprendiz #Design #Tecnologia #Prototipagem #Impressão3D #Inovação #Aprendizagem #DesenvolvimentoProfissional"]];
+const PH=[[["insa-1","Crachás do INSA sobre uma mesa","INSA badges on a table"],["insa-2","Conversa em palco com três pessoas sentadas diante de um telão","Conversation on stage with three people seated in front of a screen"],["insa-3","Três pessoas sorrindo diante de um painel do INSA","Three people smiling in front of an INSA backdrop"],["insa-4","Roda de conversa em uma sala com projeção","Group conversation in a room with a projection"],["insa-5","Três pessoas com a projeção do Grupo Lideranças ao fundo","Three people with the Leadership Group slide behind them"]],[["depois-1","Notebook com a apresentação E Depois? e um colete de Jovem Aprendiz do CIEE","Laptop showing the What Comes Next? presentation and a CIEE young apprentice vest"],["depois-2","Duas pessoas abraçadas diante da apresentação projetada","Two people side by side in front of the projected presentation"],["depois-3","Apresentação em sala de aula ao lado do telão","Presenting in a classroom next to the screen"],["depois-4","Turma assiste à dinâmica do pitch de elevador","Class watching the elevator pitch activity"],["depois-5","Apontando para um slide projetado","Pointing at a projected slide"]],[["velox-1","Três capacetes em miniatura impressos em 3D","Three 3D-printed miniature helmets"],["velox-2","Mão segurando um capacete em miniatura","Hand holding a miniature helmet"],["velox-3","Cartazes do projeto VELOX com ficha técnica","VELOX project sheets with technical details"],["velox-4","Equipe de cinco pessoas diante dos cartazes do VELOX","Team of five in front of the VELOX sheets"]]];
+let at=0;
+$('#feed').innerHTML=`<div class="ptabs" role="tablist" aria-label="Posts">${POSTS.map((p,i)=>`<button role="tab" id="pt${i}" aria-controls="post">${L(p[1],p[2])}</button>`).join('')}</div><div class="post" id="post" role="tabpanel" tabindex="0"></div><div class="fnav"><button class="btn" data-d="-1"><span aria-hidden="true">&lt;</span><span class="vh">${L('Post anterior','Previous post')}</span></button><span id="pn" role="status"></span><button class="btn" data-d="1"><span aria-hidden="true">&gt;</span><span class="vh">${L('Próximo post','Next post')}</span></button></div>`;
+document.body.insertAdjacentHTML('beforeend',`<dialog id="lb"><div class="bar"><span id="lbn"></span></div><img id="lbi" alt=""><div class="fnav"><button class="btn" data-z="-1"><span aria-hidden="true">&lt;</span><span class="vh">${L('Foto anterior','Previous photo')}</span></button><button class="btn b" data-z="0">${L('Fechar','Close')}</button><button class="btn" data-z="1"><span aria-hidden="true">&gt;</span><span class="vh">${L('Próxima foto','Next photo')}</span></button></div></dialog>`);
+const lb=$('#lb');let zi=0;
+const zoom=n=>{const a=PH[at];zi=(n+a.length)%a.length;const f=a[zi],im=$('#lbi');im.src=`assets/li-${f[0]}.jpg`;im.alt=f[root.dataset.lang==='en'?2:1];$('#lbn').textContent=`${f[0]}.jpg ${zi+1}/${a.length}`;if(!lb.open)lb.showModal()};
+lb.onclick=e=>{const b=e.target.closest('[data-z]');if(b){+b.dataset.z?zoom(zi+ +b.dataset.z):lb.close()}else if(e.target===lb)lb.close()};
+lb.onkeydown=e=>{const n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(n){e.preventDefault();e.stopPropagation();zoom(zi+n)}};
+const showP=(n,fo)=>{at=(n+POSTS.length)%POSTS.length;const p=POSTS[at],o=$('#post');o.innerHTML=`<div class="by"><b class="ava" aria-hidden="true">RS</b><div><strong>Rafael Sousa</strong><span>${L(p[3],p[4])}</span></div></div><p class="orig" lang="en">Original post in Portuguese.</p><div class="gal">${PH[at].map((f,i)=>`<button data-g="${i}"><img src="assets/li-${f[0]}.jpg" data-pt="${f[1]}" data-en="${f[2]}" alt="${f[root.dataset.lang==='en'?2:1]}"></button>`).join('')}</div><div class="ptx" lang="pt"></div>`;
+o.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>zoom(+b.dataset.g));
+o.querySelector('.ptx').innerHTML=p[5].split('\n\n').map(t=>`<p>${t.replace(/(^|\s)(#[^\s#]+)/g,'$1<span class="tag">$2</span>').replace(/\n/g,'<br>')}</p>`).join('');
+o.scrollTop=0;o.setAttribute('aria-labelledby','pt'+at);$$('.ptabs button').forEach((b,i)=>{b.setAttribute('aria-selected',i===at);b.tabIndex=i===at?0:-1});$('#pn').innerHTML=L(`${at+1} de ${POSTS.length}`,`${at+1} of ${POSTS.length}`);if(fo)$('#pt'+at).focus()};
+$$('.ptabs button').forEach((b,i)=>{b.onclick=()=>showP(i);b.onkeydown=e=>{const n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(n){e.preventDefault();e.stopPropagation();showP(at+n,true)}}});
+$$('.fnav [data-d]').forEach(b=>b.onclick=()=>showP(at+ +b.dataset.d));showP(0);
+
 /* language */
 let lang='pt';
 const setLang=(v,fx)=>{lang=v;root.dataset.lang=v;root.lang=v==='en'?'en':'pt-BR';$$('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===v));$$('img[data-pt]').forEach(i=>i.alt=i.dataset[v]);$('#rail').setAttribute('aria-label',v==='en'?'Sections':'Seções');try{localStorage.setItem('rsl-lang',v)}catch(e){}
@@ -463,7 +554,7 @@ const mark=()=>{const y=innerHeight*.4;cur=0;secs.forEach((s,i)=>{if(s.getBoundi
 if(innerHeight+scrollY>=root.scrollHeight-4)cur=S.length-1;
 $('#rail').style.setProperty('--p',cur/(S.length-1));links.forEach((a,i)=>{a.classList.toggle('on',i===cur);a.classList.toggle('done',i<cur);i===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})};
 addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
-addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'))return;mark();const n=Math.max(0,Math.min(S.length-1,(Date.now()-goT<900?go:cur)+(e.key==='ArrowRight'?1:-1)));e.preventDefault();go=n;goT=Date.now();secs[n].scrollIntoView()});
+addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('input,textarea')||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'))return;mark();const n=Math.max(0,Math.min(S.length-1,(Date.now()-goT<900?go:cur)+(e.key==='ArrowRight'?1:-1)));e.preventDefault();go=n;goT=Date.now();secs[n].scrollIntoView()});
 
 /* effects count up when they come into view */
 if(!still){const eo=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;eo.unobserve(e.target);const b=e.target,o=b.textContent,n=+o.match(/\d+/)[0],t0=performance.now();
@@ -490,6 +581,19 @@ if(!still)setInterval(()=>{if(document.hidden||B.filter(b=>b.up).length>26)retur
 const b=document.createElement('i'),z=14+Math.random()*Math.random()*80;b.up=true;b.className='bub up';b.setAttribute('aria-hidden','true');b.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*96}%;top:${Math.min(h.height,innerHeight-h.top)-z}px;--t2:${(3+Math.random()*2.5).toFixed(1)}s`;
 b.onanimationend=()=>{b.remove();B=B.filter(x=>x!==b)};o.insertBefore(b,o===homes[0]?$('.plate'):o.firstElementChild);B.push(b)})},260);
 addEventListener('pointerdown',e=>{if(still)return;const p=document.createElement('i');p.className='rip';p.style.left=e.clientX+'px';p.style.top=e.clientY+'px';document.body.append(p);setTimeout(()=>p.remove(),650)});
+/* quick message: builds a mailto link, nothing is stored or sent by the page */
+{const SUB=[['Projeto','Project'],['Colaboração','Collaboration'],['Vaga','Job opportunity'],['Só um oi','Just saying hi']],f=$('#msg'),go=$('#msend'),er=$('#merr');
+f.onsubmit=e=>e.preventDefault();
+const build=()=>{const n=$('#mname').value.trim(),t=$('#mtext').value.trim(),k=+f.querySelector('[name=topic]:checked').value,en=lang==='en';go.href='mailto:rafaleal14@outlook.com?subject='+encodeURIComponent(SUB[k][en?1:0]+(n?' - '+n:''))+'&body='+encodeURIComponent(t+(n?'\n\n'+n:''));return t};
+f.oninput=()=>{build();er.textContent='';$('#mtext').removeAttribute('aria-invalid')};
+go.onclick=e=>{if(!build()){e.preventDefault();er.textContent=lang==='en'?'Write a message first.':'Escreva um recado antes.';$('#mtext').setAttribute('aria-invalid','true');$('#mtext').focus()}}}
+/* bubble game: 20 seconds */
+{const A=$('#arena'),M=$('#gmsg');let pts=0,best=0,on=false,t0=0,sp=0,tk=0;try{best=+localStorage.getItem('rsl-bolhas')||0}catch(e){}$('#gr').textContent=best;
+const pop=b=>{if(!on||b.dead)return;b.dead=true;pts+=b.v;$('#gs').textContent=pts;const p=document.createElement('span');p.className='plus';p.textContent='+'+b.v;const c=b.getBoundingClientRect(),a=A.getBoundingClientRect();p.style.left=c.left-a.left+c.width/2-12+'px';p.style.top=c.top-a.top+'px';A.append(p);setTimeout(()=>p.remove(),600);b.remove()};
+const spawn=()=>{const b=document.createElement('button'),g=Math.random()<.16,z=g?44:46+Math.random()*26;b.type='button';b.tabIndex=-1;b.className='gb'+(g?' g':'');b.v=g?3:1;b.setAttribute('aria-hidden','true');b.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*Math.max(0,A.clientWidth-z)}px;top:${still?Math.random()*(250-z):210}px;${g?'animation-duration:1.8s':''}`;b.onpointerdown=e=>{e.preventDefault();pop(b)};A.append(b);setTimeout(()=>b.remove(),g?1800:2600)};
+const end=()=>{on=false;clearInterval(sp);clearInterval(tk);A.querySelectorAll('.gb').forEach(b=>b.remove());const rec=pts>best;if(rec){best=pts;$('#gr').textContent=best;try{localStorage.setItem('rsl-bolhas',best)}catch(e){}}$('#gend').innerHTML=L(pts+' pontos'+(rec?', novo recorde!':'!'),pts+' points'+(rec?', new best!':'!'));$('#gplay').innerHTML=L('Jogar de novo','Play again');$('#gt').textContent=0;M.style.display=''};
+$('#gplay').onclick=()=>{pts=0;on=true;t0=performance.now();$('#gs').textContent=0;M.style.display='none';A.focus({preventScroll:true});spawn();spawn();sp=setInterval(spawn,380);tk=setInterval(()=>{const l=Math.max(0,20-(performance.now()-t0)/1000);$('#gt').textContent=Math.ceil(l);$('#gbar').style.transform=`scaleX(${l/20})`;if(l<=0)end()},100)};
+A.addEventListener('keydown',e=>{if(on&&e.key===' '){e.preventDefault();const b=A.querySelector('.gb');if(b&&!e.repeat)pop(b)}})}
 $$('.red').forEach(b=>b.onclick=()=>b.classList.toggle('r'));
 $('#copy').onclick=async()=>{let m;try{await navigator.clipboard.writeText('rafaleal14@outlook.com');m=lang==='en'?'Copied.':'Copiado.'}catch(e){m=lang==='en'?'Select the address above to copy it.':'Selecione o endereço acima para copiar.'}$('#ok').textContent=m};
 
@@ -532,5 +636,4 @@ const ro=new ResizeObserver(kick);ro.observe(cv);
 }
 </script>
 
-</body>
-</html>
+</body></html>
